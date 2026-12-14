@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f1eb" />
+  <title>Untuk Kamu</title>
+  <style>
+    :root {
+      --paper: #fffdf9;
+      --ink: #493d39;
+      --muted: #8c7d75;
+      --rose: #bd817c;
+      --rose-dark: #9f625e;
+      --line: #eaded6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 16px;
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 15%, rgba(212,164,154,.20), transparent 30%),
+        radial-gradient(circle at 85% 85%, rgba(212,164,154,.16), transparent 32%),
+        #f7f1eb;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .page { width: min(100%, 680px); }
+    .topline {
+      text-align: center;
+      color: var(--muted);
+      font: 11px/1.5 Arial, sans-serif;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .envelope {
+      background: var(--paper);
+      border: 1px solid rgba(189,129,124,.25);
+      border-radius: 4px;
+      box-shadow: 0 24px 70px rgba(83,57,49,.12);
+      padding: clamp(26px, 7vw, 58px);
+      position: relative;
+      overflow: hidden;
+    }
+    .envelope::before, .envelope::after {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      border: 1px solid rgba(189,129,124,.16);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .envelope::before { top: -105px; right: -70px; }
+    .envelope::after { bottom: -115px; left: -75px; }
+    .stamp {
+      width: 42px; height: 42px;
+      margin: 0 auto 24px;
+      display: grid; place-items: center;
+      border: 1px solid #d9b6ad;
+      border-radius: 50%;
+      color: var(--rose);
+      font-size: 19px;
+    }
+    h1 {
+      margin: 0;
+      text-align: center;
+      font-size: clamp(29px, 6vw, 42px);
+      font-weight: 400;
+      letter-spacing: -.03em;
+    }
+    .subtitle {
+      margin: 12px 0 30px;
+      text-align: center;
+      color: var(--muted);
+      font: 13px/1.6 Arial, sans-serif;
+      letter-spacing: .04em;
+    }
+    .intro {
+      text-align: center;
+      color: var(--muted);
+      font: italic 15px/1.8 Georgia, serif;
+      margin: 0 auto 24px;
+      max-width: 430px;
+    }
+    button {
+      display: block;
+      margin: 0 auto;
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 24px;
+      background: var(--rose);
+      color: white;
+      font: 13px Arial, sans-serif;
+      letter-spacing: .04em;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+    button:hover { background: var(--rose-dark); transform: translateY(-1px); }
+    .letter {
+      display: none;
+      margin-top: 34px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      animation: appear .7s ease both;
+    }
+    .letter.show { display: block; }
+    .letter p {
+      font-size: 16px;
+      line-height: 1.95;
+      margin: 0 0 17px;
+    }
+    .letter .signoff { margin-top: 28px; }
+    .signature {
+      color: var(--rose-dark);
+      font-style: italic;
+      font-size: 21px;
+      margin-top: 5px;
+    }
+    .footer {
+      text-align: center;
+      color: #a99890;
+      font: 11px Arial, sans-serif;
+      letter-spacing: .08em;
+      margin-top: 22px;
+    }
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 480px) {
+      body { padding: 18px 12px; }
+      .letter p { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topline">a little letter, just for you</div>
+    <section class="envelope">
+      <div class="stamp">♡</div>
+      <h1>Untuk Kamu</h1>
+      <p class="subtitle">ada sesuatu yang pengen aku ungkapkan</p>
+      <p class="intro">"aku nggak mau cuma bilang kalau aku serius. aku pengen kamu bisa ngerasain itu dari caraku memperlakukan kamu."</p>
+      <button id="openLetter" type="button">Buka suratnya</button>
+
+      <article class="letter" id="letter">
+        <p>hai, kamu.</p>
+
+        <p>aku mungkin ga bisa buktiin semuanya cuma lewat kata-kata sekarang. tapi aku mau nunjukin lewat cara aku memperlakukan kamu, cara aku menghargai perasaan kamu, dan gimana aku bisa konsisten sama apa yang aku omongin.</p>
+
+        <p>aku ga minta kamu buat langsung percaya sama aku, apalagi ngelupain apa yang pernah kamu alamin sebelumnya. aku ngerti kalau mungkin masih ada rasa takut dan keraguan dalam diri kamu, apalagi kamu juga udah ga sepercaya itu ke aku. aku juga ga mau maksa kamu buat buru-buru nentuin apa pun.</p>
+
+        <p>tapi aku pengen kamu tau kalau aku di sini bukan cuma karena suka sama kedekatan kita sekarang. aku emang punya niat buat kenal kamu lebih jauh dan membangun sesuatu yang serius sama kamu.</p>
+
+        <p>aku ga bisa janji kalau semuanya bakal selalu baik-baik aja. tapi aku mau belajar buat menghadapi masalah tanpa saling menghindar, mau dengerin kamu, menghargai batasan kamu, dan berusaha supaya kamu ga ngerasa sendirian.</p>
+
+        <p>aku tau kepercayaan ga bisa diminta begitu aja. jadi, aku ga berharap kamu langsung yakin hanya karena surat ini. biarin waktu dan tindakan aku yang pelan-pelan nunjukin keseriusan itu.</p>
+
+        <p>aku cuma berharap kamu ga menutup kemungkinan untuk kita. kita ga harus buru-buru, dan ga harus punya semua jawabannya sekarang. kalau memang kita sama-sama mau, aku pengen kita jalanin ini pelan-pelan, dengan saling jujur dan saling menjaga.</p>
+
+        <p>terima kasih karena udah mau mengenal aku sejauh ini. apa pun yang masih kamu rasain sekarang, aku harap kamu tau kalau perasaan dan ketakutan kamu tetap aku hargai.</p>
+
+        <div class="signoff">
+          <p>jaga diri baik-baik, ya. aku sayang kamu.</p>
+          <div class="signature">— dari aku</div>
+        </div>
+      </article>
+    </section>
+    <div class="footer">dibuat dengan tulus, tanpa perlu buru-buru</div>
+  </main>
+
+  <script>
+    const button = document.getElementById("openLetter");
+    const letter = document.getElementById("letter");
+    button.addEventListener("click", () => {
+      const isOpen = letter.classList.toggle("show");
+      button.textContent = isOpen ? "Tutup suratnya" : "Buka suratnya";
+      if (isOpen) {
+        setTimeout(() => letter.scrollIntoView({ behavior: "smooth", block: "nearest" }), 80);
+      }
+    });
+  </script>
+</body>
+</html>
